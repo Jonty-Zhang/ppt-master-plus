@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "morph",
+      "effect_options": {
+        "morph_by": "object"
+      },
+      "duration": 0.7
+    },
+    "animation": {
+      "effect": "none"
+    }
+  },
+  "slides": {
+    "01_cover": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      }
+    },
+    "02_toc": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "01_cover",
+        "pairs": {
+          "nav-pill": {
+            "from": "nav-pill",
+            "to": "nav-pill"
+          }
+        }
+      }
+    },
+    "03_background": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "02_toc",
+        "pairs": {
+          "nav-pill": {
+            "from": "nav-pill",
+            "to": "nav-pill"
+          },
+          "chapter-1-number": {
+            "from": "toc-number-1",
+            "to": "section-number"
+          },
+          "chapter-1-title": {
+            "from": "toc-title-1",
+            "to": "section-title"
+          }
+        }
+      }
+    },
+    "04_feedback": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "03_background",
+        "pairs": {
+          "nav-pill": {
+            "from": "nav-pill",
+            "to": "nav-pill"
+          },
+          "chapter-1-number": {
+            "from": "section-number",
+            "to": "section-number"
+          },
+          "chapter-1-title": {
+            "from": "section-title",
+            "to": "section-title"
+          }
+        }
+      }
+    },
+    "05_solution": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "04_feedback",
+        "pairs": {
+          "nav-pill": {
+            "from": "nav-pill",
+            "to": "nav-pill"
+          }
+        }
+      }
+    },
+    "06_changes": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "05_solution",
+        "pairs": {
+          "nav-pill": {
+            "from": "nav-pill",
+            "to": "nav-pill"
+          },
+          "chapter-2-number": {
+            "from": "section-number",
+            "to": "section-number"
+          },
+          "chapter-2-title": {
+            "from": "section-title",
+            "to": "section-title"
+          }
+        }
+      }
+    },
+    "07_ending": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "06_changes",
+        "pairs": {
+          "nav-pill": {
+            "from": "nav-pill",
+            "to": "nav-pill"
+          }
+        }
+      }
+    }
+  }
+}
