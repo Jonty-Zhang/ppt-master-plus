@@ -195,3 +195,6 @@ skills/ppt-master/templates/layouts/*/exports/
 skills/ppt-master/examples/morph_*/exports/
 skills/ppt-master/examples/morph_*/backup/
 skills/ppt-master/examples/morph_*/validation/
+
+# Personal template library (preserved across repository updates)
+/skills/ppt-master/templates/local/
