@@ -34,6 +34,7 @@ Beyond the 5 core implementation archetypes, the following extended choreography
 | **Focal Image Crop Handoff** | Thumbnail crop expands to full-bleed hero photo backdrop | $P_1$: Small picture frame ($320 \times 240$); $P_2$: Full canvas ($1280 \times 720$) | Strict Picture-to-Picture parity (`p:pic` $\leftrightarrow$ `p:pic`); references the same prepared project-local image asset, never an external URL |
 | **Before / After Comparison** | State A and State B components expand or contract side-by-side | Left panel contracts from 70% to 30% width; right panel expands from 30% to 70% width | Text containers must maintain aspect ratios to avoid mid-transition line re-wrapping |
 | **Progressive Flow Stepper** | Active node status advances sequentially along a connecting pipeline | Connector rail stays static; active node indicator advances to next cardinal position | Keep connecting line static; pair only the moving indicator carrier shape |
+| **Text Continuity** | A word or number the next page is about travels and resizes into place | $P_1$ keyword, list item, or KPI becomes $P_2$'s title, focus item, or hero number | One paired text group per meaning (§2.5) |
 
 ### 1.3 Sibling Native Transition Selector (Boundary Matrix)
 
@@ -89,13 +90,28 @@ To achieve mathematically rigid rotation around a fixed pivot without translatio
 3. **Unrotated Child Coordinates**: Child shapes inside the rotating group maintain identical local coordinates across all slides.
 4. **Counter-Rotation for Upright Content**: If child text or cards must remain upright while orbiting, apply counter-rotation `transform="rotate(-angle, cx_child, cy_child)"` to the child elements. Counter-rotation changes the children's extent with the angle, so declare the same `data-pptx-bounds` on every endpoint, centered on the pivot and large enough to contain them at every angle; otherwise the frame varies between slides.
 
-### 2.5 Text Frame Mechanics & `morph_by` Matching Modes
+### 2.5 Text as a Morph Subject & `morph_by` Matching Modes
 
-- **Explicit Pairs Requirement**: When explicit object pairing keys (`morph.pairs`) are declared in `animations.json`, the configuration validator requires `morph_by: object` (mapped to OOXML `option="byObject"`). This guarantees deterministic 1:1 vector matching on named carrier shapes without word-level splitting.
-- **Word and Character Morph**: Unpaired or full-slide text transitions continue to support `morph_by: word` (`byWord`) and `morph_by: character` (`byChar`) per [`pptx-transitions.md`](../scripts/docs/pptx-transitions.md) §3.2.
-- **Text Stability & Font Sizing**: Prioritize stable font family, font size, and text containers across paired elements. Do **not** assume arbitrary `font-size` differences between text boxes will automatically interpolate smoothly in playback. When text size or content must change across slides, prefer scaling pure vector shape carriers (`<rect>`, icons) while keeping text layers stable or allowing transient text to cross-fade via native dissolve, retaining only native-verified font scaling patterns.
-- **Line Wraps**: Maintain consistent aspect ratios on text containers to prevent text from abruptly re-wrapping mid-transition.
-- **Trajectory Separation**: When multiple independent actors morph simultaneously across scenes, verify their spatial motion corridors to ensure interpolation trajectories do not cross or cut through adjacent visual elements.
+Text is a Morph subject, not only a passenger that cross-fades: when a word, number, or heading carries meaning into the next page, pair it.
+
+| Text pattern | $P_1 \to P_2$ | Pair |
+|---|---|---|
+| Keyword expansion | A list item or TOC row becomes the next page's title, which "opens up" that line | Item → title |
+| Title handoff | A centered cover or section headline settles into the content header | Headline → header (§3.3) |
+| Focus shift | Same list on both pages; the current item grows and takes the accent color, the others dim | Each item → itself |
+| Number carry | A summary figure becomes its detail page's hero number | Number → number |
+| Label with its object | A label travels with the shape or picture it names | Label → label |
+| Rephrase in place | A short claim is reworded at the same spot | Frame → frame; glyphs cross-fade |
+
+- **One text per paired group**: pair a direct-root `<g id>` holding one `<text>`; both endpoints export as a group around one text box. Split a card whose text and background change differently into layers (§3.5).
+- **Same string tweens cleanly**: identical text interpolates position, size, and color; different strings re-seat the frame and cross-fade, fine for short headings and labels, never for paragraphs — body copy cross-fades unpaired.
+- **Size may change** (for example 28 → 56 → 22 px): keep the font family and the line breaks identical at both ends so nothing re-wraps mid-tween.
+- **Structured decks**: placeholder slots cannot pair; author continuing text as Slide-local groups, as [`liquid_glass`](../templates/decks/liquid_glass/templates/design_spec.md) does.
+- **Keys per meaning**: one key per chapter or item (`chapter-1-title`, `kpi-retention`), so neighboring edges never share an undeclared `!!` name.
+- **Explicit pairs require `morph_by: object`** (`option="byObject"`).
+- **Word and character Morph**: a destination without pairs may use `morph_by: word` / `character` ([`pptx-transitions.md`](../scripts/docs/pptx-transitions.md) §3.2) so shared words travel to their new positions.
+- **Playback check**: size changes may scale differently in PowerPoint and WPS; play the edge once, and keep the size unchanged if a player jumps.
+- **Trajectory separation**: when several actors morph at once, keep their paths from crossing each other or nearby elements.
 
 ### 2.6 Off-Canvas Staging Protocol
 
@@ -255,33 +271,11 @@ A compact card in a multi-card overview expands to a large detail modal or full-
 
 ## 4. Phase Workflow & Decision Ownership
 
-```
-+-----------------------------------------------------------------------------------+
-| PLAN PHASE (Step 4 - Strategist / Plan Core)                                      |
-| - Identifies cross-slide continuity needs from brief or user instructions.        |
-| - Allocates consecutive slide slots (P_N and P_N+1).                              |
-| - Records proposed continuity roles in design_spec.md §IX:                        |
-|   "Motion suggestion: Morph (hub spoke A from P01 to P02; key: alpha-carrier)"    |
-+-----------------------------------------------------------------------------------+
-                                         |
-                                         v
-+-----------------------------------------------------------------------------------+
-| DO PHASE (Step 6 - Executor / SVG Authoring)                                      |
-| - Authors visually complete static SVGs for both slides.                          |
-| - Enforces stationary nav text labels; isolates moving highlight into active-pill.|
-| - Centers rotating groups on the pivot to maintain frame invariance.              |
-| - Marks wholly off-canvas actors with data-pptx-morph-staging="true".             |
-+-----------------------------------------------------------------------------------+
-                                         |
-                                         v
-+-----------------------------------------------------------------------------------+
-| POST-PROCESSING (Step 7 - Customize Animations Stage)                             |
-| - Runs `animation_config.py list-groups` to inspect finalized anchor IDs.         |
-| - Authors animations.json sidecar: declares transition effect "morph".            |
-| - Maps source and destination IDs into `morph.pairs.<key>`.                       |
-| - Preflight validator checks adjacency and container compatibility.               |
-+-----------------------------------------------------------------------------------+
-```
+| Phase | Owner | Morph work |
+|---|---|---|
+| Plan (Step 4) | Strategist / plan core | Identify cross-slide continuity from the brief or the user, give it consecutive slots ($P_N$, $P_{N+1}$), and record the role in `design_spec.md` §IX, e.g. `Motion suggestion: Morph (hub spoke A from P01 to P02; key: alpha-carrier)` |
+| Do (Step 6) | Executor | Author both slides as complete static SVGs; keep nav labels stationary and the highlight in its own group; center rotating groups on the pivot; mark wholly off-canvas actors `data-pptx-morph-staging="true"` |
+| Post-processing (Step 7) | Customize Animations | Inspect final anchor ids with `animation_config.py list-groups`, set `effect: morph`, map ids into `morph.pairs.<key>`; preflight checks adjacency and container compatibility |
 
 ---
 
