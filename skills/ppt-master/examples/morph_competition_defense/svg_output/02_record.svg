@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="Source Han Sans CN, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F8F6"/>
+  <g id="bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <path d="M 0 286 L 392 164 L 232 720 L 0 720 Z" fill="#DBEDE6"/>
+    <path d="M 0 478 L 387 720 L 0 720 Z" fill="#C6E5DC"/>
+    <path d="M 1174 0 L 1280 0 L 1280 88 Z" fill="#DBEDE6"/>
+  </g>
+  <g id="question" data-pptx-bounds="74 52 918 75">
+    <text x="78" y="104" font-size="48" font-family="Source Han Serif CN, serif" font-weight="bold" fill="#0B493D">招领信息里，哪些线索可以公开？</text>
+  </g>
+  <g id="project-mark" data-pptx-bounds="1098 56 100 58">
+    <text x="1104" y="96" font-size="32" font-family="Source Han Serif CN, serif" font-weight="bold" fill="#0B493D">拾签</text>
+  </g>
+
+  <!-- The narrow screenshot keeps its original 14:25 ratio. Leaders stay separate. -->
+  <g id="record" data-pptx-bounds="122 154 280 500">
+    <image x="122" y="154" width="280" height="500" href="../images/record.png" preserveAspectRatio="xMinYMid meet"/>
+  </g>
+  <g id="public-filters" data-pptx-bounds="409 203 791 119">
+    <circle cx="420" cy="262" r="7" fill="#087659"/>
+    <line x1="420" y1="262" x2="528" y2="262" stroke="#087659" stroke-width="2"/>
+    <text x="554" y="248" font-size="32" font-weight="bold" fill="#0B493D">品类和拾取地点用来筛选</text>
+    <text x="554" y="296" font-size="26" fill="#292929">先筛出水杯，再选拾取地点“图书馆”。</text>
+  </g>
+  <g id="visible-clue" data-pptx-bounds="409 356 791 115">
+    <circle cx="420" cy="412" r="7" fill="#087659"/>
+    <line x1="420" y1="412" x2="528" y2="412" stroke="#087659" stroke-width="2"/>
+    <text x="554" y="398" font-size="32" font-weight="bold" fill="#0B493D">照片用来比对外观</text>
+    <text x="554" y="446" font-size="26" fill="#292929">杯身是黑色的，杯盖上有一根红色提绳。</text>
+  </g>
+  <g id="private-check" data-pptx-bounds="409 504 791 145">
+    <circle cx="420" cy="606" r="7" fill="#087659"/>
+    <line x1="420" y1="606" x2="528" y2="606" stroke="#087659" stroke-width="2"/>
+    <text x="554" y="548" font-size="32" font-weight="bold" fill="#0B493D">认领时再核对隐藏细节</text>
+    <text x="554" y="596" font-size="26" fill="#292929"><tspan x="554" dy="0">照片不展示<tspan font-weight="bold" fill="#087659">杯底刻字</tspan>。</tspan><tspan x="554" dy="38">申请人需要在服务台说出刻字内容。</tspan></text>
+  </g>
+</svg>

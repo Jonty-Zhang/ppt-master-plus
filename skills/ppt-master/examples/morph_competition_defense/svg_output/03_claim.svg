@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="Source Han Sans CN, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B493D" />
+  <g id="bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <path d="M 0 0 L 418 0 L 0 238 Z" fill="#105746" />
+    <path d="M 652 720 L 1280 482 L 1280 720 Z" fill="#105746" />
+    <path d="M 913 720 L 1280 482 L 1280 720 Z" fill="#13634F" />
+  </g>
+  <g id="question" data-pptx-bounds="74 52 1128 75">
+    <text x="78" y="104" font-size="48" font-family="Source Han Serif CN, serif" font-weight="bold" fill="#FFFFFF">提交认领申请后，谁来核对？</text>
+  </g>
+
+  <g id="student" data-pptx-bounds="62 214 350 287">
+    <path d="M 172 228 L 273 228 L 305 262 L 305 382 L 172 382 Z" fill="#E9F7F0" />
+    <path d="M 273 228 L 273 262 L 305 262 Z" fill="#73B299" />
+    <circle cx="210" cy="269" r="17" fill="#087659" />
+    <path d="M 185 309 C 186 277 234 277 235 309 Z" fill="#087659" />
+    <line x1="191" y1="332" x2="287" y2="332" stroke="#4D7568" stroke-width="5" />
+    <line x1="191" y1="353" x2="264" y2="353" stroke="#4D7568" stroke-width="5" />
+    <text x="238" y="459" font-size="32" font-weight="bold" text-anchor="middle" fill="#FFFFFF">学生选中水杯</text>
+  </g>
+  <g id="message" data-pptx-bounds="530 211 210 59">
+    <text x="640" y="251" font-size="26" text-anchor="middle" fill="#D8FF68">发送认领申请</text>
+  </g>
+  <!-- One fixed trail: the endpoints remain readable without motion. -->
+  <path id="flight-guide" data-pptx-role="decoration" d="M 480 350 L 565.76 321.2 C 583.68 314.72 610.56 311.12 638.72 311.12 C 670.72 311.12 696.32 314.72 714.24 321.2 L 800 350" stroke="#D8FF68" stroke-width="3" stroke-dasharray="8 9" fill="none" />
+  <g id="paper-plane" data-pptx-bounds="440 326 80 48">
+    <polygon points="440,340 520,326 468,355" fill="#F4FFCB" />
+    <polygon points="468,355 520,326 466,374" fill="#8EBD29" />
+    <polygon points="466,374 477,358 520,326" fill="#B3E543" />
+    <polygon points="477,358 520,326 499,373" fill="#D8FF68" />
+  </g>
+  <g id="desk" data-pptx-bounds="748 212 470 289">
+    <!-- The 80-by-48 plane lands just above the open tray at x=800. -->
+    <path d="M 751 380 L 761 402 L 841 402 L 851 380" fill="none" stroke="#D8FF68" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M 852 390 L 872 390 Q 892 390 892 369 L 892 368 Q 892 359 907 359 L 938 359" fill="none" stroke="#73B299" stroke-width="4"/>
+    <path d="M 952 235 L 1134 235 L 1150 280 L 936 280 Z" fill="#E9F7F0" />
+    <path d="M 984 235 L 1014 235 L 1009 280 L 973 280 Z M 1072 235 L 1102 235 L 1113 280 L 1077 280 Z" fill="#73B299" />
+    <rect x="946" y="280" width="9" height="80" fill="#A6D4BE" />
+    <rect x="1131" y="280" width="9" height="80" fill="#A6D4BE" />
+    <circle cx="1043" cy="307" r="18" fill="#E9F7F0" />
+    <path d="M 1007 356 C 1009 319 1077 319 1079 356 Z" fill="#E9F7F0" />
+    <rect x="935" y="352" width="216" height="30" fill="#73B299" />
+    <text x="1043" y="459" font-size="32" font-weight="bold" text-anchor="middle" fill="#FFFFFF">服务台接收申请</text>
+  </g>
+  <g id="receipt" data-pptx-bounds="106 528 1068 110" text-anchor="middle">
+    <text x="640" y="572" font-size="32" fill="#FFFFFF">学生到场说出刻字，<tspan font-weight="bold" fill="#D8FF68">工作人员核对杯底</tspan>。</text>
+    <text x="640" y="621" font-size="26" fill="#D0E6DE">如果刻字不符，服务台暂不交还水杯。</text>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="Source Han Sans CN, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FCFAF7"/>
+  <g id="bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <path d="M 820 0 L 1280 0 L 1280 720 L 820 720 Z" fill="#F0EBF1"/>
+    <path d="M 0 0 L 1280 0 L 1280 10 L 0 10 Z" fill="#502255"/>
+  </g>
+  <g id="claim" data-pptx-bounds="62 40 738 78">
+    <text x="72" y="94" font-size="44" font-family="Source Han Serif CN, serif" font-weight="bold" fill="#502255">从 0 ms 开始，两次采到波峰</text>
+  </g>
+  <g id="protocol" data-pptx-bounds="62 120 738 57">
+    <text x="74" y="153" font-size="25" fill="#352D38">三角波周期为 8 ms，每隔 4 ms 采样一次。</text>
+  </g>
+  <g id="sampling-comb" data-pptx-bounds="116 183 504 44" fill="#A63718">
+    <line x1="128" y1="192" x2="608" y2="192" stroke="#A63718" stroke-width="3"/>
+    <path d="M 128 192 V 207 M 288 192 V 207 M 448 192 V 207 M 608 192 V 207" stroke="#A63718" stroke-width="3" fill="none"/>
+    <path d="M 119 204 H 137 L 128 219 Z M 279 204 H 297 L 288 219 Z M 439 204 H 457 L 448 219 Z M 599 204 H 617 L 608 219 Z"/>
+  </g>
+  <g id="signal" data-pptx-bounds="60 232 740 346">
+    <g id="signal-chartArea">
+      <path d="M 128 252 H 768 M 128 318 H 768 M 128 384 H 768 M 128 450 H 768 M 288 252 V 516 M 448 252 V 516 M 608 252 V 516 M 768 252 V 516" stroke="#D9D1D9" stroke-width="2" fill="none"/>
+      <path d="M 128 252 V 516 H 768" stroke="#554B57" stroke-width="2" fill="none"/>
+      <!-- chart-plot-area: object=signal | 128,252,768,516 -->
+      <path d="M 128 516 L 288 252 L 448 516 L 608 252 L 768 516" fill="none" stroke="#502255" stroke-width="5" stroke-linejoin="round"/>
+      <g id="samples" fill="#A63718" stroke="#FCFAF7" stroke-width="3">
+        <circle cx="128" cy="516" r="12"/>
+        <circle cx="288" cy="252" r="12"/>
+        <circle cx="448" cy="516" r="12"/>
+        <circle cx="608" cy="252" r="12"/>
+      </g>
+    </g>
+    <g font-size="20" fill="#554B57" text-anchor="end">
+      <text x="101" y="260">8 V</text>
+      <text x="101" y="392">4 V</text>
+      <text x="101" y="524">0 V</text>
+    </g>
+    <g font-size="20" fill="#554B57" text-anchor="middle">
+      <text x="128" y="556">0</text>
+      <text x="288" y="556">4</text>
+      <text x="448" y="556">8</text>
+      <text x="608" y="556">12</text>
+      <text x="759" y="556">16 ms</text>
+    </g>
+  </g>
+  <g id="condition" data-pptx-bounds="860 46 374 105">
+    <text x="874" y="86" font-size="26" font-weight="bold" fill="#502255">对照 A</text>
+    <text x="874" y="131" font-size="24" fill="#352D38">采样从波谷开始</text>
+  </g>
+  <g id="readings" data-pptx-bounds="860 177 374 165">
+    <text x="874" y="210" font-size="24" fill="#352D38">四次读数（V）</text>
+    <text x="874" y="272" font-size="39" font-weight="bold" fill="#A63718">0, 8, 0, 8</text>
+    <line x1="874" y1="323" x2="1204" y2="323" stroke="#B8A8BC" stroke-width="2"/>
+  </g>
+  <g id="peak" data-pptx-bounds="860 357 374 200">
+    <text x="874" y="398" font-size="24" fill="#352D38">最高读数</text>
+    <text x="870" y="482" font-size="72" font-weight="bold" fill="#502255">8 V</text>
+    <text x="874" y="537" font-size="24" fill="#352D38">恰好等于真实峰值。</text>
+  </g>
+  <g id="source" data-pptx-bounds="62 593 737 90">
+    <text x="74" y="625" font-size="20" fill="#554B57"><tspan x="74" dy="0">无噪声解析示例。实线表示电压，圆点标出取样位置。</tspan><tspan x="74" dy="34">取样范围从 0 ms 到 16 ms，不含右端点。</tspan></text>
+  </g>
+  <g id="question" data-pptx-bounds="860 590 372 103">
+    <text x="874" y="626" font-size="26" font-weight="bold" fill="#502255"><tspan x="874" dy="0">采样间隔不变，</tspan><tspan x="874" dy="39">就一定能读到峰值吗？</tspan></text>
+  </g>
+</svg>

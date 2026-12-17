@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {"effect": "none"},
+    "animation": {"effect": "none", "stagger": 0}
+  },
+  "slides": {
+    "02_shift": {
+      "transition": {"effect": "morph", "effect_options": {"morph_by": "object"}, "duration": 0.65},
+      "morph": {
+        "from": "01_control",
+        "pairs": {"sampling-comb": {"from": "sampling-comb", "to": "sampling-comb"}}
+      }
+    }
+  }
+}

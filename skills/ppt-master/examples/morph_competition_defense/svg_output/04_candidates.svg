@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="Source Han Sans CN, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F8F6" />
+  <g id="bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#DBEDE6">
+    <path d="M 1174 0 L 1280 0 L 1280 88 Z" />
+    <path d="M 948 720 L 1280 566 L 1280 720 Z" />
+  </g>
+  <g id="finding" data-pptx-bounds="74 52 1136 76">
+    <text x="78" y="104" font-size="48" font-family="Source Han Serif CN, serif" font-weight="bold" fill="#0B493D">12 条模拟记录，筛选后剩 1 条</text>
+  </g>
+  <g id="sample" data-pptx-bounds="74 132 1136 56">
+    <text x="80" y="166" font-size="26" fill="#292929">水杯、雨伞、背包各有 4 条记录，每类物品在 4 个地点各登记 1 次。</text>
+  </g>
+
+  <g id="candidate-count" data-pptx-bounds="72 196 949 391">
+    <g id="candidate-count-chartArea">
+      <line x1="320" y1="202" x2="320" y2="532" stroke="#648776" stroke-width="2" />
+      <line x1="320" y1="532" x2="980" y2="532" stroke="#648776" stroke-width="2" />
+      <line x1="540" y1="202" x2="540" y2="532" stroke="#C6DCD1" stroke-width="2" />
+      <line x1="760" y1="202" x2="760" y2="532" stroke="#C6DCD1" stroke-width="2" />
+      <line x1="980" y1="202" x2="980" y2="532" stroke="#C6DCD1" stroke-width="2" />
+      <!-- chart-plot-area: object=candidate-count | 320,202,980,532 -->
+      <rect x="320" y="232" width="660" height="50" fill="#80B7A1" />
+      <rect x="320" y="342" width="220" height="50" fill="#308B70" />
+      <rect x="320" y="452" width="55" height="50" fill="#0B493D" />
+    </g>
+    <text x="286" y="267" text-anchor="end" font-size="26" fill="#292929">全部记录</text>
+    <text x="286" y="377" text-anchor="end" font-size="26" fill="#292929">仅筛选水杯</text>
+    <text x="286" y="487" text-anchor="end" font-size="26" font-weight="bold" fill="#0B493D">再选图书馆</text>
+    <text x="320" y="564" text-anchor="middle" font-size="20" fill="#486457">0</text>
+    <text x="540" y="564" text-anchor="middle" font-size="20" fill="#486457">4</text>
+    <text x="760" y="564" text-anchor="middle" font-size="20" fill="#486457">8</text>
+    <text x="980" y="564" text-anchor="middle" font-size="20" fill="#486457">12</text>
+  </g>
+  <g id="counts" data-pptx-bounds="1034 196 168 349" fill="#0B493D" font-size="32" font-weight="bold" text-anchor="end">
+    <text x="1186" y="271">12 条</text>
+    <text x="1186" y="381">4 条</text>
+    <text x="1186" y="491">1 条</text>
+  </g>
+  <g id="limit" data-pptx-bounds="74 599 1128 71">
+    <line x1="80" y1="608" x2="80" y2="661" stroke="#087659" stroke-width="6" />
+    <text x="106" y="644" font-size="26" fill="#292929">这里数的是<tspan font-weight="bold" fill="#087659">符合条件的记录</tspan>，还不知道学生能否找回水杯。</text>
+  </g>
+</svg>

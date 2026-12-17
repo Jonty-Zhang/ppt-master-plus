@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {"effect": "none"},
+    "animation": {"effect": "none", "stagger": 0}
+  },
+  "slides": {
+    "02_record": {
+      "transition": {"effect": "morph", "effect_options": {"morph_by": "object"}, "duration": 0.65},
+      "morph": {
+        "from": "01_cover",
+        "pairs": {"project": {"from": "project-name", "to": "project-mark"}}
+      }
+    },
+    "03_claim": {
+      "groups": {
+        "paper-plane": {"order": 1, "effect": "path_arc_up", "trigger": "on-click", "duration": 0.75, "decelerate": 0.2},
+        "receipt": {"order": 2, "effect": "entrance_fade", "trigger": "after-previous", "duration": 0.25}
+      }
+    },
+    "04_candidates": {
+      "groups": {
+        "candidate-count": {"order": 1, "effect": "entrance_wipe", "effect_options": {"direction": "right"}, "trigger": "on-click", "duration": 0.45},
+        "counts": {"order": 2, "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45},
+        "limit": {"order": 3, "effect": "entrance_fade", "trigger": "after-previous", "duration": 0.25}
+      }
+    },
+    "05_exception": {
+      "groups": {
+        "wrong-place": {"order": 1, "effect": "entrance_fade", "trigger": "on-click", "duration": 0.25},
+        "boundary": {"order": 2, "effect": "entrance_fade", "trigger": "after-previous", "duration": 0.25}
+      }
+    }
+  }
+}

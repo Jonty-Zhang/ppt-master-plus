@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="Source Han Sans CN, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F8F6" />
+  <g id="bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#DBEDE6">
+    <path d="M 1174 0 L 1280 0 L 1280 88 Z" />
+    <path d="M 0 197 L 310 362 L 0 530 Z" />
+  </g>
+  <g id="exception" data-pptx-bounds="74 52 1136 87">
+    <text x="78" y="104" font-size="48" font-family="Source Han Serif CN, serif" font-weight="bold" fill="#0B493D">地点记错了，结果也只有 1 条</text>
+  </g>
+
+  <g id="target" data-pptx-bounds="62 180 329 337">
+    <circle cx="216" cy="293" r="106" fill="#D8FF68" />
+    <path d="M 256 226 C 310 230 307 265 281 304 C 272 320 269 341 282 348" stroke="#E45437" stroke-width="10" fill="none" />
+    <path d="M 203 221 L 257 231 Q 267 234 264 247 L 243 363 Q 240 378 225 376 L 163 365 Q 149 362 151 347 L 173 232 Q 176 216 203 221 Z" fill="#17302A" />
+    <path d="M 187 196 L 267 211 L 261 241 L 181 226 Z" fill="#17231F" />
+    <path d="M 196 201 L 192 221 M 208 203 L 204 223 M 220 205 L 216 225 M 232 207 L 228 227 M 244 209 L 240 229 M 256 211 L 252 231" stroke="#4D6159" stroke-width="4" fill="none" />
+    <path d="M 185 248 L 166 342" stroke="#57726A" stroke-width="6" stroke-linecap="round" fill="none" />
+    <text x="216" y="451" text-anchor="middle" font-size="32" font-weight="bold" fill="#0B493D">目标水杯 A01</text>
+    <text x="216" y="496" text-anchor="middle" font-size="26" fill="#292929">拾取地点是图书馆</text>
+  </g>
+  <g id="alternatives" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="leftBrace" data-pptx-frame="408 206 64 280" fill="none" stroke="#087659" stroke-width="4">
+    <path d="M 472 486 A 32 5.33 0 0 1 440 480.67 L 440 351.33 A 32 5.33 0 0 0 408 346 A 32 5.33 0 0 0 440 340.67 L 440 211.33 A 32 5.33 0 0 1 472 206 Z" stroke="none" />
+    <path d="M 472 486 A 32 5.33 0 0 1 440 480.67 L 440 351.33 A 32 5.33 0 0 0 408 346 A 32 5.33 0 0 0 440 340.67 L 440 211.33 A 32 5.33 0 0 1 472 206" />
+  </g>
+  <g id="correct-place" data-pptx-bounds="505 183 691 138">
+    <text x="520" y="235" font-size="32" font-weight="bold" fill="#0B493D">选图书馆</text>
+    <line x1="706" y1="224" x2="784" y2="224" stroke="#087659" stroke-width="2" />
+    <text x="812" y="235" font-size="32" font-weight="bold" fill="#0B493D">1 条记录，编号 A01</text>
+    <text x="520" y="288" font-size="26" fill="#292929">目标水杯还在候选列表里。</text>
+  </g>
+  <g id="wrong-place" data-pptx-bounds="505 382 691 142">
+    <text x="520" y="434" font-size="32" font-weight="bold" fill="#9B3121">选体育馆</text>
+    <line x1="706" y1="423" x2="784" y2="423" stroke="#9B3121" stroke-width="2" stroke-dasharray="7 5" />
+    <text x="812" y="434" font-size="32" font-weight="bold" fill="#9B3121">1 条记录，编号 A02</text>
+    <text x="520" y="487" font-size="26" fill="#292929">名单里只剩另一只水杯，目标已经被排除。</text>
+  </g>
+  <g id="boundary" data-pptx-bounds="74 569 1128 103">
+    <line x1="80" y1="575" x2="1198" y2="575" stroke="#A0C8B8" stroke-width="2" />
+    <text x="80" y="641" font-size="32" font-weight="bold" fill="#0B493D">候选记录少，不能说明找得准。</text>
+  </g>
+</svg>

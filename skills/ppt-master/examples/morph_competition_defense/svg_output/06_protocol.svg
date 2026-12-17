@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="Source Han Sans CN, sans-serif" data-pptx-page-role="ending">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B493D"/>
+  <g id="bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <path d="M 660 720 L 1280 438 L 1280 720 Z" fill="#105746"/>
+    <path d="M 946 720 L 1280 438 L 1280 720 Z" fill="#13634F"/>
+    <path d="M 1090 0 L 1280 0 L 1280 138 Z" fill="#105746"/>
+  </g>
+  <g id="next-question" data-pptx-bounds="74 50 1144 85">
+    <text x="78" y="104" font-size="48" font-family="Source Han Serif CN, serif" font-weight="bold" fill="#FFFFFF">一键撤销地点筛选，能减少漏检吗？</text>
+  </g>
+  <g id="protocol" data-pptx-bounds="74 147 1130 106">
+    <text x="80" y="182" font-size="26" fill="#D0E6DE"><tspan x="80" dy="0">实验计划：仍用这 12 条模拟记录。学生随机分组，每人查找一次目标水杯。</tspan><tspan x="80" dy="43">两组都从体育馆的错误结果开始。对照组手动重选，实验组还可以一键撤销地点筛选。</tspan></text>
+  </g>
+  <g id="deadline" data-pptx-bounds="72 281 343 259">
+    <circle cx="234" cy="404" r="105" fill="none" stroke="#72B69C" stroke-width="4"/>
+    <line x1="234" y1="299" x2="234" y2="319" stroke="#D8FF68" stroke-width="6"/>
+    <line x1="234" y1="489" x2="234" y2="509" stroke="#72B69C" stroke-width="4"/>
+    <line x1="129" y1="404" x2="149" y2="404" stroke="#72B69C" stroke-width="4"/>
+    <line x1="319" y1="404" x2="339" y2="404" stroke="#72B69C" stroke-width="4"/>
+    <text x="234" y="392" text-anchor="middle" font-size="26" fill="#FFFFFF">限时</text>
+    <text x="234" y="449" text-anchor="middle" font-size="44" font-weight="bold" fill="#D8FF68">60 秒</text>
+  </g>
+  <g id="miss-rate" data-pptx-bounds="432 285 786 123">
+    <text x="444" y="330" font-size="32" font-weight="bold" fill="#D8FF68">先比漏检率</text>
+    <text x="444" y="381" font-size="26" fill="#FFFFFF">每组未在限时内选对 A01 的人数，除以该组总人数。</text>
+  </g>
+  <g id="retrieval-time" data-pptx-bounds="432 427 786 119">
+    <text x="444" y="469" font-size="32" font-weight="bold" fill="#D8FF68">再比查找用时</text>
+    <text x="444" y="520" font-size="26" fill="#FFFFFF">只在选对的学生中，比较两组从开始到选中的中位用时。</text>
+  </g>
+  <g id="decision" data-pptx-bounds="74 580 1128 91">
+    <line x1="80" y1="586" x2="1198" y2="586" stroke="#72B69C" stroke-width="2"/>
+    <text x="80" y="647" font-size="26" fill="#FFFFFF">如果只有用时缩短、漏检率没有下降，就不能说撤销功能减少了漏检。</text>
+  </g>
+</svg>

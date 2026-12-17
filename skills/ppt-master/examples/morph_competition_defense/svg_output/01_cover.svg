@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" font-family="Source Han Sans CN, sans-serif" data-pptx-page-role="cover">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B493D"/>
+  <g id="bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <path d="M 418 720 L 1280 296 L 1280 720 Z" fill="#105746"/>
+    <path d="M 788 720 L 1280 334 L 1280 720 Z" fill="#13634F"/>
+    <path d="M 10 635 C 104 600 335 699 494 615 C 610 553 529 478 493 531 C 449 596 586 647 709 469" fill="none" stroke="#5C9D84" stroke-width="3" stroke-dasharray="9 12"/>
+  </g>
+  <g id="project-name" data-pptx-bounds="86 174 350 164">
+    <text x="92" y="294" font-family="Source Han Serif CN, serif" font-size="112" font-weight="bold" fill="#D8FF68">拾签</text>
+  </g>
+  <g id="product" data-pptx-bounds="94 344 508 72">
+    <text x="98" y="394" font-size="48" font-weight="bold" fill="#FFFFFF">校园失物招领原型</text>
+  </g>
+  <g id="job" data-pptx-bounds="96 442 512 80">
+    <text x="98" y="472" font-size="26" fill="#D0E6DE"><tspan x="98" dy="0">学生按品类和地点筛选失物，</tspan><tspan x="98" dy="38">再到服务台核对物品细节。</tspan></text>
+  </g>
+  <g id="illustrated-tag" data-pptx-bounds="646 0 596 688">
+    <path d="M 866 84 L 1068 120 L 1196 252 L 1116 655 L 684 571 L 762 168 Z" fill="#08382E"/>
+    <path d="M 862 74 L 1058 109 L 1176 236 L 1096 638 L 668 554 L 748 150 Z" fill="#ECF5F1"/>
+    <path d="M 668 554 L 1176 236 L 1096 638 Z" fill="#C6E5DC"/>
+    <path d="M 668 554 L 1096 638 L 1014 539 Z" fill="#9ECCBE"/>
+    <circle cx="963" cy="149" r="35" fill="#87BDAA"/>
+    <circle cx="963" cy="149" r="25" fill="#0B493D"/>
+    <path d="M 926 0 C 965 84 917 173 959 163 C 988 156 1008 38 1082 0" fill="none" stroke="#D8FF68" stroke-width="12"/>
+    <circle cx="912" cy="374" r="154" fill="#D8FF68"/>
+    <path d="M 969 273 C 1052 276 1043 340 1003 394 C 982 422 981 448 1010 453" fill="none" stroke="#BA432D" stroke-width="16"/>
+    <path d="M 968 268 C 1052 272 1043 332 1003 388 C 982 416 981 442 1010 447" fill="none" stroke="#F86343" stroke-width="14"/>
+    <path d="M 887 263 L 977 280 Q 988 287 984 307 L 953 475 Q 949 499 922 495 L 838 479 Q 814 474 818 450 L 850 281 Q 854 259 887 263 Z" fill="#17302A"/>
+    <path d="M 881 253 L 966 269 L 961 296 L 876 280 Z" fill="#0B1E1A"/>
+    <path d="M 872 222 Q 873 215 882 216 L 978 235 Q 985 236 984 245 L 977 278 L 866 257 Z" fill="#17231F"/>
+    <path d="M 885 224 L 880 250 M 900 227 L 895 253 M 915 230 L 910 256 M 930 233 L 925 259 M 945 236 L 940 262 M 960 239 L 955 265" fill="none" stroke="#4D6159" stroke-width="5"/>
+    <path d="M 868 302 L 840 449 Q 839 458 850 460" fill="none" stroke="#57726A" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 852 280 L 979 304" fill="none" stroke="#647C73" stroke-width="4"/>
+  </g>
+</svg>
