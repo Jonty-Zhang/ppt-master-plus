@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1000" viewBox="0 0 560 1000" font-family="Source Han Sans CN, sans-serif">
+  <title>拾签原型中的失物登记页：图书馆的黑色水杯</title>
+  <defs>
+    <linearGradient id="steel">
+      <stop stop-color="#101615"/>
+      <stop offset="0.15" stop-color="#394D48"/>
+      <stop offset="0.28" stop-color="#2A3534"/>
+      <stop offset="0.74" stop-color="#1C2523"/>
+      <stop offset="1" stop-color="#090E0C"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D6E8E6"/>
+      <stop offset="1" stop-color="#9AC3B9"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="556" height="996" rx="36" fill="#FFFFFF" stroke="#9CB9B3" stroke-width="4"/>
+  <path d="M38 2H522Q558 2 558 38V116H2V38Q2 2 38 2Z" fill="#0B4A40"/>
+  <path d="M76 40L54 60L76 80" stroke="#C5FA72" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <text x="280" y="78" text-anchor="middle" font-size="48" font-weight="bold" fill="#FFFFFF">失物详情</text>
+  <text x="64" y="206" font-size="52" font-weight="bold" fill="#202724">黑色水杯</text>
+  <path d="M83 279Q41 229 83 228Q125 229 83 279Z" fill="#0E7055"/>
+  <circle cx="83" cy="245" r="7" fill="#FFFFFF"/>
+  <text x="125" y="273" font-size="44" fill="#0E7055">图书馆</text>
+  <rect x="36" y="324" width="488" height="488" rx="18" fill="url(#ground)"/>
+  <path d="M52 812L524 481V739L421 812Z" fill="#B4D7CF"/>
+  <ellipse cx="290" cy="761" rx="135" ry="20" fill="#385A53" opacity=".24"/>
+  <g transform="rotate(10 280 558)">
+    <path d="M333 419C419 376 443 473 410 552S386 685 420 689" stroke="#7F3728" stroke-width="18" fill="none"/>
+    <path d="M333 412C419 369 443 466 410 545S386 678 420 682" stroke="#E4543B" stroke-width="18" fill="none"/>
+    <rect x="203" y="419" width="158" height="341" rx="34" fill="url(#steel)"/>
+    <path d="M207 448Q282 465 357 448" stroke="#60786F" stroke-width="5" fill="none"/>
+    <rect x="210" y="368" width="144" height="74" rx="17" fill="url(#steel)"/>
+    <rect x="204" y="418" width="156" height="13" rx="6" fill="#101714"/>
+    <path d="M224 376V409M235 376V409M246 376V409M257 376V409M268 376V409M279 376V409M290 376V409M301 376V409M312 376V409M323 376V409M334 376V409" stroke="#42534E" stroke-width="4"/>
+    <path d="M223 488V711" stroke="#B3C7C1" stroke-width="8" stroke-linecap="round" opacity=".28"/>
+    <path d="M218 742Q282 761 346 742" stroke="#647F78" stroke-width="3" fill="none"/>
+  </g>
+  <rect x="36" y="854" width="488" height="104" rx="52" fill="#0E7055"/>
+  <text x="280" y="923" text-anchor="middle" font-size="46" font-weight="bold" fill="#FFFFFF">申请认领</text>
+</svg>
